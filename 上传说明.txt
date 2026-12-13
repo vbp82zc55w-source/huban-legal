@@ -1,0 +1,13 @@
+把本文件夹里的 5 个文件，全部覆盖上传到 GitHub 仓库 huban-legal 的根目录：
+
+  index.html          隐私政策 + 用户协议（中文，已补雪道/轨迹/订阅说明）
+  privacy-en.html     隐私政策（英文，已补同内容）
+  README.md           仓库首页说明（含法律文档与开放数据链接）
+  trails-osm.json     雪道数据（19 个雪场 / 1719 条，已上传过，可覆盖）
+  ODbL-1.0.txt        许可证全文（已上传过，可覆盖）
+
+上传方式：GitHub 仓库 → Add file → Upload files → 拖进这 5 个文件 → Commit。
+
+上传后等 1–2 分钟 GitHub Pages 重建，然后检查：
+  https://vbp82zc55w-source.github.io/huban-legal/
+  搜 "OpenStreetMap" 和 "180 天" 应能搜到
